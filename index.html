@@ -91,6 +91,10 @@
 
   .split { display: grid; grid-template-columns: 1fr 1.2fr; gap: 30px; align-items: center; }
   .watch { display: flex; gap: 14px; justify-content: center; }
+  .duo { display: grid; grid-template-columns: minmax(0, 2.02fr) minmax(0, 0.71fr); gap: 24px; align-items: start; }
+  .duo figure { margin: 0; }
+  .duo img { width: 100%; height: auto; border-radius: 24px; box-shadow: var(--shadow); border: 1px solid rgba(255,255,255,0.06); }
+  .duo figcaption { margin-top: 10px; color: var(--muted); text-align: center; }
   .watch img { width: 30%; border-radius: 38px; box-shadow: var(--shadow); }
 
   .private { background: var(--card); border-radius: 28px; padding: 32px 22px; text-align: center; }
@@ -107,6 +111,8 @@
     .phones { grid-template-columns: repeat(2, 1fr); }
     .features { grid-template-columns: 1fr; }
     .split { grid-template-columns: 1fr; }
+    .duo { grid-template-columns: minmax(0, 1fr); }
+    .duo figure + figure { max-width: 320px; margin-inline: auto; }
   }
 </style>
 </head>
@@ -119,6 +125,8 @@
       <p class="lead">Talk Summary writes down what was said, tells the speakers apart and turns it into a short, faithful summary with key points and action items, all on your iPhone.</p>
       <div class="badges">
         <span class="badge">iPhone</span>
+        <span class="badge">iPhone Duo</span>
+        <span class="badge">iPad</span>
         <span class="badge">Apple Watch</span>
         <span class="badge">About 100 languages</span>
         <span class="badge">On device</span>
@@ -140,6 +148,15 @@
       </div>
     </section>
 
+    <section id="new">
+      <h2>Coming in 1.2: made for iPhone Duo</h2>
+      <p class="sub">Open it, and your conversations and the summary sit side by side.</p>
+      <div class="duo">
+        <figure><img src="images/duo-open.jpg" width="1400" height="985" alt="iPhone Duo open: the list of conversations on the left, the summary on the right, and a handle between them" loading="lazy"><figcaption>Drag the handle to give either side more room. Half folded like a book, they meet at the fold.</figcaption></figure>
+        <figure><img src="images/duo-laptop.jpg" width="900" height="1279" alt="iPhone Duo standing like a laptop: conversations on the upper half, the summary on the lower half" loading="lazy"><figcaption>Stand it up like a laptop and read below the fold.</figcaption></figure>
+      </div>
+    </section>
+
     <section>
       <h2>Small app, big ears</h2>
       <p class="sub">Everything you need to remember a conversation, and nothing you don't.</p>
@@ -149,7 +166,7 @@
         <div class="card"><h3><span class="dot" style="background:var(--peach)"></span>Who said what</h3><p>The transcript is split by speaker, whether it's just you or a whole group, with the time of every line.</p></div>
         <div class="card"><h3><span class="dot" style="background:var(--coral)"></span>Record in a tap</h3><p>Start from Control Center, the Action button, a Lock Screen widget or Siri. Pause for a call, and finish right from the Lock Screen or the Dynamic Island.</p></div>
         <div class="card"><h3><span class="dot" style="background:var(--blush)"></span>Notes, Reminders, Calendar</h3><p>Save a summary to Notes, add action items to Reminders with a tap, or turn one into a Calendar event. Siri can read your latest summary.</p></div>
-        <div class="card"><h3><span class="dot" style="background:var(--lavender)"></span>Meet Bunbun</h3><p>Bunbun, a fluffy plush bunny, keeps you company: listening, thinking and handing you the notebook when your summary is ready.</p></div>
+        <div class="card"><h3><span class="dot" style="background:var(--lavender)"></span>Meet Bunbun</h3><p>Bunbun, a fluffy plush bunny in a mint sweater, keeps you company: listening, thinking and handing you the notebook when your summary is ready.</p></div>
       </div>
     </section>
 
